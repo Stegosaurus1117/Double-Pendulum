@@ -1002,6 +1002,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b7f5425bd73fdc140a9f8451bc3d5e1d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  ps: {fileID: 0}
+  basePen: {fileID: 0}
+  rotPen: {fileID: 0}
+  rbBase: {fileID: 0}
+  rbRot: {fileID: 0}
+  rbBase2: {fileID: 0}
+  rbRot2: {fileID: 0}
+  rod1: {fileID: 0}
+  rod2: {fileID: 0}
+  rod3: {fileID: 0}
+  rod4: {fileID: 0}
+  rotator: {fileID: 0}
+  rotating: {fileID: 0}
+  slidescript: {fileID: 0}
 --- !u!1 &689985096
 GameObject:
   m_ObjectHideFlags: 0
@@ -2726,7 +2740,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1513414182}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.008726558, y: 0.999962, z: 0, w: 0}
+  m_LocalRotation: {x: 0.9063079, y: 0.42261827, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -2734,7 +2748,7 @@ Transform:
   - {fileID: 5687357}
   - {fileID: 1934244154}
   m_Father: {fileID: 380414072}
-  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 130}
 --- !u!1 &1899762568
 GameObject:
   m_ObjectHideFlags: 0
